@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, "Segoe UI", Arial, sans-serif; margin: 0; background: #f3f6f9; color: #1d2a36; }
+header { background: #0b4f7a; color: #fff; padding: 1.2rem 1.5rem; }
+header h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: .2rem 0 0; opacity: .85; }
+main { max-width: 720px; margin: 1.5rem auto; padding: 0 1rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 6px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+th, td { padding: .7rem 1rem; text-align: left; border-bottom: 1px solid #e3e9ef; }
+th { background: #dbe7f1; }
+.num { text-align: right; white-space: nowrap; }
+.vacio, .aviso { padding: 1rem; background: #fff3cd; border-radius: 6px; }
+.aviso { background: #f8d7da; font-weight: 600; }
+footer { text-align: center; font-size: .85rem; color: #5b6b79; padding: 1rem; }
+pre { background: #1e2a35; color: #e6edf3; padding: .8rem; border-radius: 6px; overflow-x: auto; }
+code { background: #e3e9ef; padding: 0 .25rem; border-radius: 3px; }
+a { color: #0b4f7a; }
+.acciones { margin: 0 0 1rem; }
+.boton, button { background: #0b4f7a; color: #fff; border: 0; border-radius: 5px; padding: .45rem .9rem; cursor: pointer; font-size: .95rem; text-decoration: none; display: inline-block; }
+button.peligro { background: #b02a37; }
+form.formulario { background: #fff; padding: 1.2rem; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+form.formulario label { display: block; margin-top: .8rem; font-weight: 600; }
+form.formulario input { width: 100%; padding: .5rem; margin-top: .25rem; border: 1px solid #b8c4cf; border-radius: 4px; font-size: 1rem; }
+.error { color: #842029; background: #f8d7da; padding: .6rem .9rem; border-radius: 6px; }
